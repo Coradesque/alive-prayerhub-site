@@ -112,7 +112,8 @@
         return;
       }
       fields.resposta.value = '';
-      if (data.status === 'locked') say('Muitas tentativas erradas para esta conta. Aguarde 15 minutos e tente novamente.', 'error');
+      if (data.status === 'locked') say('Muitas tentativas erradas para este e-mail. Por segurança, novas tentativas ficam bloqueadas por um tempo, que aumenta se os erros continuarem. Tente mais tarde ou exclua a conta pelo aplicativo.', 'error');
+      else if (data.status === 'throttled') say('O servidor recebeu muitas tentativas em pouco tempo. Aguarde e tente novamente mais tarde.', 'error');
       else if (data.status === 'mismatch') say('Os dados não conferem. Confira o nome completo, a data de nascimento, o e-mail, a pergunta e a resposta, exatamente como no cadastro.', 'error');
       else if (data.status === 'invalid') say('Preencha todos os campos e tente novamente.', 'error');
       else say('Não foi possível falar com o servidor agora. Tente novamente em alguns minutos.', 'error');
