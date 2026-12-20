@@ -1,0 +1,2 @@
+# O banco confere o MD5 do texto bíblico: o arquivo não pode ter as quebras de linha convertidas.
+dados/biblia/*.tsv -text
