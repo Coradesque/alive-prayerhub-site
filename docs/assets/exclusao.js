@@ -1,4 +1,4 @@
-// Exclusão da conta pelo site. Os dados vão direto para a função account-deletion do Supabase do ALIVE,
+// Exclusão da conta pelo site. Os dados vão direto para a função account-deletion do Supabase do Livety Dwell,
 // que confere tudo no banco (nome completo, nascimento, e-mail, pergunta e resposta) e exclui a conta.
 (function () {
   'use strict';

@@ -1,4 +1,4 @@
-# Texto bíblico usado pelo ALIVE
+# Texto bíblico usado pelo Livety Dwell
 
 `blivre.tsv` traz o texto da **Bíblia Livre** (BLIVRE), um versículo por linha, em UTF-8. Cada linha tem quatro campos separados por tabulação:
 
@@ -7,7 +7,7 @@
 3. o versículo;
 4. o texto.
 
-O banco do ALIVE carrega este arquivo uma vez, por migração, e confere o MD5 antes de carregar. O app usa o arquivo para buscar o texto da referência que a pessoa escolhe para o perfil. A migração aponta para um commit fixo, então mudar o arquivo depois não altera o que já foi carregado.
+O banco do Livety Dwell carrega este arquivo uma vez, por migração, e confere o MD5 antes de carregar. O app usa o arquivo para buscar o texto da referência que a pessoa escolhe para o perfil. A migração aponta para um commit fixo, então mudar o arquivo depois não altera o que já foi carregado.
 
 ## Fonte e licença
 
